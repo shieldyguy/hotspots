@@ -11,14 +11,14 @@ button{font:inherit;color:inherit;border:0;background:#fbf5e6;touch-action:none;
 #again{left:50%;transform:translateX(-50%);padding:10px 15px;white-space:nowrap;font-size:14px}#again:active{transform:translate(calc(-50% + 3px),4px)}
 #meter{position:absolute;left:50%;margin-left:-85px;width:170px;top:calc(64px + env(safe-area-inset-top));text-align:center;font-size:13px}#bar{height:26px;background:#24352f66;box-shadow:4px 5px 0 #24352f33}#word{position:absolute;inset:0;line-height:27px;pointer-events:none}.low #word{color:#fbf5e6}#fill{height:100%;background:#fbf5e6;transform-origin:0 0}.low #fill{background:#e4503a}.kohl #fill{background:#a9cf5c}
 #go,#brake{position:absolute;border-radius:50%;bottom:calc(34px + env(safe-area-inset-bottom))}#go{right:22px;width:108px;height:108px;background:#ee8434;font-size:20px}#brake{right:142px;width:78px;height:78px;font-size:15px}
-#act{position:absolute;right:22px;bottom:calc(164px + env(safe-area-inset-bottom));padding:15px 19px;background:#f3be45;font-size:17px}
-#base{display:none;position:absolute;width:112px;height:112px;margin:-56px;border-radius:50%;background:#fbf5e644;border:3px solid #fbf5e6aa;pointer-events:none}#knob{position:absolute;left:50%;top:50%;width:48px;height:48px;margin:-24px;border-radius:50%;background:#fbf5e6}
-#hint{position:absolute;left:24px;bottom:calc(60px + env(safe-area-inset-bottom));max-width:230px;line-height:1.35;pointer-events:none}
+#act{position:absolute;right:37px;bottom:calc(160px + env(safe-area-inset-bottom));width:78px;height:78px;border-radius:50%;font-size:15px}
+#base{position:absolute;left:90px;top:calc(100% - 100px - env(safe-area-inset-bottom));opacity:.55;width:112px;height:112px;margin:-56px;border-radius:50%;background:#fbf5e644;border:3px solid #fbf5e6aa;pointer-events:none}#base.on{opacity:1}@media(hover:hover) and (pointer:fine){#base{display:none}}#knob{position:absolute;left:50%;top:50%;width:48px;height:48px;margin:-24px;border-radius:50%;background:#fbf5e6}
+#hint{position:absolute;left:24px;bottom:calc(172px + env(safe-area-inset-bottom));max-width:230px;line-height:1.35;pointer-events:none}
 #river{position:absolute;left:50%;top:30%;transform:translate(-50%,-50%);background:#fbf5e6;padding:20px 28px;text-align:center;box-shadow:7px 9px 0 #24352f55;white-space:nowrap;pointer-events:none}#river b{display:block;font-size:30px;margin-bottom:8px}#river span{display:block;line-height:1.5}
 #load{position:absolute;inset:0;display:grid;place-items:center;font-size:44px}.ready #load{display:none}
-</style>  <script type="module" crossorigin src="/rideon/assets/index-TTQJ4Dwn.js"></script>
+</style>  <script type="module" crossorigin src="/rideon/assets/index-BEBsv_BG.js"></script>
 </head><body><canvas id="c"></canvas>
 <button id="home" class="t">Patio</button><button id="again" class="t" hidden></button><div id="clock" class="t" hidden></div>
 <div id="meter" hidden><div id="bar"><div id="fill"></div></div><span id="word">Hold</span></div>
-<div id="hint">Drag here to walk. Go up to something.</div><div id="river" hidden></div><div id="base"><div id="knob"></div></div>
-<button id="act" hidden></button><button id="brake" hidden>Brake</button><button id="go" hidden>Pedal</button><div id="load">Ride On</div></body></html>
+<div id="hint"></div><div id="river" hidden></div><div id="base"><div id="knob"></div></div>
+<button id="act" hidden>Off</button><button id="brake" hidden>Brake</button><button id="go" hidden>Pedal</button><div id="load">Ride On</div></body></html>
