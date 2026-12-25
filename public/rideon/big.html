@@ -15,13 +15,17 @@ button{font:inherit;color:inherit;border:0;background:#fbf5e6;touch-action:none;
 #base{position:absolute;left:90px;top:calc(100% - 100px - env(safe-area-inset-bottom));opacity:.55;width:112px;height:112px;margin:-56px;border-radius:50%;background:#fbf5e644;border:3px solid #fbf5e6aa;pointer-events:none}#base.on{opacity:1}@media(hover:hover) and (pointer:fine){#base{display:none}}#knob{position:absolute;left:50%;top:50%;width:48px;height:48px;margin:-24px;border-radius:50%;background:#fbf5e6}
 #hint{position:absolute;left:24px;bottom:calc(172px + env(safe-area-inset-bottom));max-width:230px;line-height:1.35;pointer-events:none}
 #river{position:absolute;left:50%;top:30%;transform:translate(-50%,-50%);background:#fbf5e6;padding:20px 28px;text-align:center;box-shadow:7px 9px 0 #24352f55;white-space:nowrap;pointer-events:none}#river b{display:block;font-size:30px;margin-bottom:8px}#river span{display:block;line-height:1.5}
+#tune{right:14px;padding:9px 13px;font-size:14px}
+#panel{position:absolute;left:10px;top:calc(60px + env(safe-area-inset-top));width:142px;background:#fbf5e699;box-shadow:4px 5px 0 #24352f55;padding:6px 8px;font-size:11px;line-height:1}
+#panel .r{position:relative;height:25px;margin:2px 0;background:#24352f22;touch-action:none;cursor:ew-resize}#panel .f{position:absolute;inset:0;background:#ee8434;transform-origin:0 0;pointer-events:none}#panel .l{position:absolute;inset:0;padding:7px 6px;display:flex;justify-content:space-between;pointer-events:none}
+#panel .b{display:flex;gap:6px;margin-top:6px}#panel .b button{flex:1;padding:7px 0;font-size:11px;box-shadow:2px 3px 0 #24352f55}
 #load{position:absolute;inset:0;display:grid;place-items:center;font-size:44px}.ready #load{display:none}
-</style>  <script type="module" crossorigin src="/rideon/assets/big-CO5VJcfx.js"></script>
+</style>  <script type="module" crossorigin src="/rideon/assets/big-BvxdkwBK.js"></script>
   <link rel="modulepreload" crossorigin href="/rideon/assets/hands-BVNANYgA.js">
   <link rel="modulepreload" crossorigin href="/rideon/assets/game-C31Cvq0_.js">
   <link rel="modulepreload" crossorigin href="/rideon/assets/bones-C-sYe95O.js">
 </head><body><canvas id="c"></canvas>
-<button id="home" class="t">Reset</button><button id="again" class="t">Stroll</button><div id="clock" class="t" hidden></div>
+<button id="home" class="t">Reset</button><button id="again" class="t">Stroll</button><div id="clock" class="t" hidden></div><button id="tune" class="t">Gait</button><div id="panel" hidden></div>
 <div id="meter" hidden><div id="bar"><div id="fill"></div></div><span id="word">Hold</span></div>
 <div id="hint"></div><div id="river" hidden></div><div id="base"><div id="knob"></div></div>
 <svg id="over" style="position:absolute;inset:0;width:100%;height:100%;pointer-events:none"></svg><button id="act">Drop</button><button id="brake" hidden></button><button id="go" hidden></button><div id="load">Ride On</div></body></html>
